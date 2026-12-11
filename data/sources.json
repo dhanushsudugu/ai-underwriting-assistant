@@ -1,0 +1,16 @@
+[
+  {
+    "id": "FEMA-SFIP-GP",
+    "title": "Standard Flood Insurance Policy - General Property Form",
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_F-123-general-property-SFIP_2021.pdf",
+    "filename": "fema_general_property_policy.pdf",
+    "publisher": "FEMA"
+  },
+  {
+    "id": "FEMA-NFIP-2024-04",
+    "title": "NFIP Flood Insurance Manual - April 2024",
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_nfip_flood-insurance-manual_042024.pdf",
+    "filename": "fema_flood_insurance_manual_2024.pdf",
+    "publisher": "FEMA"
+  }
+]
